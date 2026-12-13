@@ -1,0 +1,14 @@
+{
+  "manifest_version": 1,
+  "version": 1,
+  "type": "APP",
+  "name": { "ja": "Zorynto Kiten 住所整形", "en": "Zorynto Kiten Address" },
+  "description": {
+    "ja": "住所を Kiten で分解・検証し、正規化した住所と座標をレコードに入れます。保存時の自動実行と、一覧の一括実行に対応しています。",
+    "en": "Parses and validates Japanese addresses with Kiten and writes the normalized address and coordinates into the record."
+  },
+  "icon": "image/icon.png",
+  "homepage_url": { "ja": "https://zorynto.com", "en": "https://zorynto.com" },
+  "desktop": { "js": ["js/desktop.js"], "css": ["css/desktop.css"] },
+  "config": { "html": "html/config.html", "js": ["js/config.js"], "css": ["css/config.css"], "required_params": [] }
+}

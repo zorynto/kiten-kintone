@@ -1,0 +1,6 @@
+/* Zorynto palette: ink / stone / bone / paper. No shadows, no motion. */
+.zk-bar { --ink: #1D1918; --stone: #B8AEA9; --bone: #F1ECE8; --paper: #FBF9F7; display: inline-flex; align-items: center; gap: 12px; margin: 0 0 0 12px; font-size: 13px; color: var(--ink); }
+.zk-btn { height: 32px; padding: 0 16px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--paper); font-size: 13px; font-weight: 700; cursor: pointer; }
+.zk-btn:hover { background: #4A403D; }
+.zk-btn:disabled { background: var(--bone); color: var(--stone); border-color: var(--stone); cursor: default; }
+.zk-status { max-width: 520px; line-height: 1.5; }

@@ -1,0 +1,27 @@
+{
+  "name": "@zorynto/kiten-kintone",
+  "version": "0.1.0",
+  "description": "kintone レコードの住所を Zorynto Kiten API で分解・正規化・座標化・2指紋付与するプラグイン",
+  "license": "MIT",
+  "author": "Zorynto",
+  "homepage": "https://zorynto.com/addons/kintone",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zorynto/kiten-kintone.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "pack": "node build.mjs --pack",
+    "test": "node --experimental-strip-types --no-warnings --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@kintone/cli": "^1.22.4",
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.0",
+    "linkedom": "^0.18.15",
+    "typescript": "^5.7.0"
+  }
+}

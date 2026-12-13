@@ -1,0 +1,21 @@
+/* Zorynto palette: ink / umber / stone / bone / paper. No shadows, no motion. */
+.zk-config { --ink: #1D1918; --umber: #4A403D; --stone: #B8AEA9; --bone: #F1ECE8; --paper: #FBF9F7; max-width: 720px; padding: 24px 16px 64px; color: var(--ink); font-size: 14px; line-height: 1.7; }
+.zk-config h1 { margin: 0 0 8px; font-size: 24px; font-weight: 900; }
+.zk-config h2 { margin: 32px 0 8px; padding-top: 12px; border-top: 1px solid var(--stone); font-size: 16px; font-weight: 900; }
+.zk-config label { display: block; margin: 12px 0 4px; font-weight: 700; }
+.zk-lead, .zk-note { margin: 4px 0 0; color: var(--umber); font-size: 13px; }
+.zk-input { box-sizing: border-box; width: 100%; max-width: 520px; height: 36px; padding: 0 10px; border: 1px solid var(--stone); border-radius: 10px; background: var(--paper); color: var(--ink); font-size: 14px; }
+.zk-input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.zk-narrow { width: 120px; }
+.zk-row { display: grid; grid-template-columns: 220px 1fr; gap: 12px; align-items: center; }
+.zk-row label { margin: 8px 0; }
+.zk-check { margin: 12px 0; }
+.zk-check input { margin-right: 8px; }
+.zk-check label { display: inline; margin: 0; font-weight: 700; }
+.zk-msg { margin: 24px 0 0; font-weight: 700; }
+.zk-msg p { margin: 4px 0; }
+.zk-actions { display: flex; gap: 12px; margin-top: 16px; }
+.zk-btn { height: 36px; padding: 0 20px; border: 1px solid var(--ink); border-radius: 999px; background: var(--paper); color: var(--ink); font-size: 14px; font-weight: 700; cursor: pointer; }
+.zk-primary { background: var(--ink); color: var(--paper); }
+.zk-btn:disabled { background: var(--bone); color: var(--stone); border-color: var(--stone); cursor: default; }
+@media (max-width: 640px) { .zk-row { grid-template-columns: 1fr; gap: 0; } }
