@@ -34,7 +34,7 @@ Node.js 22 以上を用意し、以下を実行します。
 
 ```bash
 git clone https://github.com/zorynto/kiten-kintone.git
-cd kintone-kintone
+cd kiten-kintone
 npm install
 npm run pack
 ```
